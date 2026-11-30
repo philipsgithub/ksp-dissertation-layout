@@ -1,6 +1,6 @@
 # KSP Dissertation Layout (Fork)
 
-This is a fork of the [KIT Scientific Publishing (KSP) dissertation template](https://gitlab.cc-asp.fraunhofer.de/kit-ksp/dissertation-template) by Michael Grinberg with an updated A4 XeLaTeX layout.
+This is a fork of the [KIT Scientific Publishing (KSP) dissertation template](https://gitlab.cc-asp.fraunhofer.de/kit-ksp/dissertation-template) by Michael Grinberg (recently moved to Github [dissertation-template](https://github.com/migiosb/dissertation-template)) with an updated A4 XeLaTeX layout.
 It is an independent fork, not an official template of KIT, KSP or Fraunhofer.
 
 The `master` branch matches the original template, and `layout_updates` contains the layout changes.
